@@ -26,7 +26,7 @@ A small, interpretable model scores each KLT correspondence from local tracking 
 3. **Tracking:** FAST + pyramidal KLT with 12 cues per match (FB / LK error, texture, track age, position, flow consistency).
 4. **Reliability:** gradient-boosted classifier predicting whether a match is a *geometric inlier*, i.e. within 1 px (Sampson distance) of the ground-truth epipolar geometry.
 5. **Pose:** OpenCV USAC PROSAC ordered by the score, one sample per 8×4 grid cell first, verified against MAGSAC++. Errors are measured in rotation and translation direction; no ground-truth scale is used.
-6. **3D:** scale-ambiguous two-view triangulation.
+6. **VO trajectory:** frame-to-frame poses chained into a camera path (plus scale-ambiguous two-view 3D points).
 
 ## Data and conditions
 
@@ -53,6 +53,12 @@ A small, interpretable model scores each KLT correspondence from local tracking 
 | Boreas rain | 0.827 | 0.803 | +0.024 [+0.016, +0.032] |
 | Boreas overcast | 0.865 | 0.831 | +0.034 [+0.021, +0.045] |
 | Boreas night | 0.704 | 0.685 | +0.019 [−0.021, +0.062] |
+
+**VO trajectory.** Frame-to-frame poses chained over the first 250 frames of the untouched KITTI 07 sequence. Monocular VO has no metric scale, so each step's length is taken from ground truth (for plotting only); rotation and direction come from each estimator. ATE = RMS position error. Scores come from the same compact model as the opening figure (`docs/assets/make_vo_trajectories.py`).
+
+![VO trajectories on KITTI 07](docs/assets/vo_trajectories.png)
+
+On clean and unseen-snow frames, the gridded pipelines (FB and learned) stay close to ground truth while MAGSAC++ drifts. Under heavy rain with lens drops every method drifts. A single run per condition, so small ATE differences are not meaningful; the frame-level statistics below are the real test.
 
 **Relative pose.** Accurate frames (rotation < 0.5° and direction < 5°), as % of all frames:
 

@@ -110,7 +110,7 @@ A.text(ox + Wb / 2, BY + BH - 0.6, r"relative pose $(\mathbf{R}, \hat{\mathbf{t}
 arrow((ox + Wb / 2, Y - 0.02), (ox + Wb / 2, BY + BH + 0.02))
 A.text(9.0, 0.45, "Metrics: per-frame ROC-AUC  ·  accurate / catastrophic frame rate (rotation and translation-direction error)  ·  3D contamination", ha="center",
        va="center", fontsize=13, color="#333", style="italic")
-fig.savefig(f"{OUT}/architecture.png", dpi=120); plt.close(fig)
+fig.savefig(f"{OUT}/architecture_detailed.png", dpi=120); plt.close(fig)
 
 # ===================================================================== teaser
 fig, axs = plt.subplots(1, 2, figsize=(18, 3.45))
