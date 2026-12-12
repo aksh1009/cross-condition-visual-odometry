@@ -63,7 +63,7 @@ a4.set_xlim(0, W); a4.set_ylim(H, 0)
 a5 = fig.add_axes([(xs[5] + 0.3) / 18, (Y + 0.6) / FH, (Wc - 0.6) / 18, (Hc - 1.25) / FH])
 g = T["gt"]; a5.plot(g[:, 0], g[:, 2], color="#222", lw=2.4); r = T[(("snow", 1), "learned + grid (ours)")]["pos"]; a5.plot(r[:, 0], r[:, 2], color="#e07b39", lw=1.8)
 a5.set_aspect("equal", adjustable="datalim"); a5.set_xticks([]); a5.set_yticks([]); a5.grid(False); [q.set_visible(False) for q in a5.spines.values()]
-fig.savefig(f"{OUT}/architecture.png", dpi=120); plt.close(fig)
+fig.savefig(f"{OUT}/architecture_simple.png", dpi=120); plt.close(fig)
 
 # ================================================================= trajectories
 fig, axs = plt.subplots(1, 3, figsize=(18, 6.2))
