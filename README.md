@@ -5,7 +5,7 @@
 A small, interpretable model scores each KLT correspondence from local tracking and motion cues. It is trained on four synthetic degradations on KITTI 00, then tested on unseen degradations, two other KITTI sequences and real snow, rain, night and overcast drives from Boreas.
 
 ![FB error vs learned reliability on an unseen snow frame](docs/assets/teaser_fb_vs_learned.png)
-<sub>One unseen-snow KITTI frame. Scores come from a compact model retrained by <code>docs/assets/make_readme_figures.py</code>; all numbers below come from the full study.</sub>
+<sub>One unseen-snow KITTI frame; colour = rank within the frame (green = trusted), rings = top 40, magenta × = top-ranked geometric outliers. Scores come from a compact model retrained by <code>docs/assets/make_figure_inputs.py</code>; all numbers below come from the full study.</sub>
 
 ## Key findings
 
@@ -17,9 +17,9 @@ A small, interpretable model scores each KLT correspondence from local tracking 
 | ⚠️ **3D** | Low-reliability points are 38% geometric outliers vs ~6% for the most reliable, but the final two-view reconstruction is unchanged. |
 | ❌ **Real night** | No significant gain (+0.019, CI [−0.021, +0.062]). |
 
-## Pipeline
+## Method
 
-![Pipeline](docs/assets/pipeline.png)
+![Architecture](docs/assets/architecture.png)
 
 1. **Data:** KITTI odometry 00 / 05 / 07 (grayscale, GT poses) and four Boreas drives.
 2. **Degradation:** 7 synthetic families × 3 levels. Train on fog, night, blur and rain; never train on snow, JPEG or glare.
@@ -30,10 +30,8 @@ A small, interpretable model scores each KLT correspondence from local tracking 
 
 ## Data and conditions
 
-<table>
-<tr><td><img src="docs/assets/degradations.png" alt="Synthetic degradations"></td></tr>
-<tr><td><img src="docs/assets/boreas_conditions.png" alt="Boreas real conditions"></td></tr>
-</table>
+![Conditions](docs/assets/data_conditions.png)
+<sub>Rows 1–2: synthetic degradations on KITTI (heavy level; * = never used for training). Row 3: real Boreas drives.</sub>
 
 | evaluation set | what it tests | frames |
 |---|---|---:|
@@ -67,11 +65,11 @@ A small, interpretable model scores each KLT correspondence from local tracking 
 
 Most of the gain over RANSAC and MAGSAC++ comes from the robust-estimation pipeline itself. The learned score ties with FB once sampling is spatially spread.
 
-![Where the pose gains come from](results/figures/fig04b_pose_gain_attribution.png)
+![Reliability and pose](docs/assets/results_reliability_pose.png)
 
-**3D.** Two-view points from the most and least reliable thirds of matches. Reliability flags wrong points (right panel: 30% vs 7% outlier-derived), but not more precise depth.
+**3D.** Triangulating all matches and binning them by predicted reliability: low-reliability points are mostly geometric outliers, but depth precision does not improve with reliability.
 
-![Reliability-coloured two-view points](results/figures/fig08c_reliability_coloured_points.png)
+![Reconstruction](docs/assets/results_reconstruction.png)
 
 Full tables are in [`results/tables/`](results/tables/), and a written summary is in [`results/summary.md`](results/summary.md).
 
@@ -102,7 +100,7 @@ src/         data_loader, degradations, feature_tracker, reliability_model,
              pose_estimation, spatial_sampling, reconstruction, evaluation
 configs/     default / quick / full
 results/     figures, tables, summary
-docs/        methodology, reproducibility, datasets, README figures
+docs/        methodology, reproducibility, datasets, README figures + scripts
 ```
 
 **Next step:** coverage-aware learning, i.e. training the reliability model to favour spatially spread, geometrically useful matches instead of applying a grid after ranking.
