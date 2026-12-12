@@ -1,0 +1,11 @@
+# Versions of the environment in which the published full run was executed (see results/run_config.json).
+numpy==2.5.3
+pandas==3.0.5
+opencv-python-headless==4.14.0.94
+scipy==1.18.1
+scikit-learn==1.10.0
+matplotlib==3.11.2
+remotezip==0.12.6
+PyYAML==6.0.3
+ipykernel
+nbconvert

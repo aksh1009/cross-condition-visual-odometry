@@ -1,0 +1,8 @@
+# Same as full.yaml but without the optional Boreas download.
+quick: false
+run_recon: true
+run_boreas: false
+clean_run: false
+reuse_legacy_cache: false
+kitti_root: ./data/kitti
+output_dir: ./results/run

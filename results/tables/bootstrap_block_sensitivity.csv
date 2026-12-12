@@ -1,0 +1,13 @@
+data,comparison,block,diff_pts,CI,p
+KITTI 07 (PRIMARY),verified-rel-grid − verified-fb-grid,10,-0.2677376171352075,"[-0.83, +0.24]",0.331
+KITTI 07 (PRIMARY),verified-rel-grid − verified-fb-grid,25,-0.2677376171352075,"[-0.88, +0.27]",0.358
+KITTI 07 (PRIMARY),verified-rel-grid − verified-fb-grid,50,-0.2677376171352075,"[-0.80, +0.22]",0.323
+KITTI 00 test,verified-rel-grid − verified-fb-grid,10,0.4905239687848384,"[-0.16, +1.14]",0.14
+KITTI 00 test,verified-rel-grid − verified-fb-grid,25,0.4905239687848384,"[-0.11, +1.16]",0.118
+KITTI 00 test,verified-rel-grid − verified-fb-grid,50,0.4905239687848384,"[-0.18, +1.16]",0.161
+KITTI 05,verified-rel-grid − verified-fb-grid,10,0.428380187416332,"[-0.13, +0.99]",0.167
+KITTI 05,verified-rel-grid − verified-fb-grid,25,0.428380187416332,"[-0.21, +1.10]",0.218
+KITTI 05,verified-rel-grid − verified-fb-grid,50,0.428380187416332,"[-0.16, +1.07]",0.175
+KITTI 07,verified-rel-grid − verified-random-grid,10,0.8835341365461846,"[+0.27, +1.53]",0.005
+KITTI 07,verified-rel-grid − verified-random-grid,25,0.8835341365461846,"[+0.24, +1.53]",0.002
+KITTI 07,verified-rel-grid − verified-random-grid,50,0.8835341365461846,"[+0.13, +1.66]",0.02

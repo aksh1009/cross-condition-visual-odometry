@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite it as below."
+title: "Cross-Condition Generalization of Feature Reliability for Robust Monocular Visual Odometry"
+authors:
+  - family-names: "Jawahar"
+    given-names: "Akshita"
+date-released: 2026-12-12
+repository-code: "https://github.com/aksh1009/cross-condition-visual-odometry"
+license: MIT
+keywords: [visual odometry, feature reliability, domain generalization, robust estimation, two-view geometry]

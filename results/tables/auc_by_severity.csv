@@ -1,0 +1,71 @@
+seq,family,level,scorer,auc_ood
+00,blur,heavy,fb heuristic,0.7066947349561167
+00,blur,heavy,local,0.7671690996918111
+00,blur,light,fb heuristic,0.8355015001617689
+00,blur,light,local,0.8756515337299046
+00,blur,medium,fb heuristic,0.8026649319681223
+00,blur,medium,local,0.8511972337613414
+00,fog,heavy,fb heuristic,0.7458578237183524
+00,fog,heavy,local,0.745200053166764
+00,fog,light,fb heuristic,0.8399397066457429
+00,fog,light,local,0.8733007137739786
+00,fog,medium,fb heuristic,0.8169590051961592
+00,fog,medium,local,0.8470374277949627
+00,glare,heavy,fb heuristic,0.8371748524125638
+00,glare,heavy,local,0.8766495111886113
+00,glare,light,fb heuristic,0.850730250000927
+00,glare,light,local,0.8904700378134165
+00,glare,medium,fb heuristic,0.8460106653442921
+00,glare,medium,local,0.8805237743032449
+00,jpeg,heavy,fb heuristic,0.7784640271750914
+00,jpeg,heavy,local,0.8321685427336355
+00,jpeg,light,fb heuristic,0.8319500970389244
+00,jpeg,light,local,0.8799505644014594
+00,jpeg,medium,fb heuristic,0.8146149665438811
+00,jpeg,medium,local,0.8641680186663209
+00,night,heavy,fb heuristic,0.808183283023979
+00,night,heavy,local,0.8560442691682084
+00,night,light,fb heuristic,0.8359949855897476
+00,night,light,local,0.8715594801715459
+00,night,medium,fb heuristic,0.8255622871001893
+00,night,medium,local,0.8640471745654343
+00,rain,heavy,fb heuristic,0.6957734792069815
+00,rain,heavy,local,0.7820322772919615
+00,rain,light,fb heuristic,0.7359269590158539
+00,rain,light,local,0.8252719210247808
+00,rain,medium,fb heuristic,0.7056069444599669
+00,rain,medium,local,0.7917583242474109
+00,snow,heavy,fb heuristic,0.6861234386945196
+00,snow,heavy,local,0.8313920949589365
+00,snow,light,fb heuristic,0.7419669595974174
+00,snow,light,local,0.8905367906604007
+00,snow,medium,fb heuristic,0.7101767627876924
+00,snow,medium,local,0.8790951674038615
+05,blur,heavy,fb heuristic,0.7692016605518065
+05,blur,heavy,local,0.8220542508267927
+05,blur,medium,fb heuristic,0.8593067934245502
+05,blur,medium,local,0.9093956607111879
+05,fog,heavy,fb heuristic,0.7396839813854902
+05,fog,heavy,local,0.7492243040938346
+05,fog,medium,fb heuristic,0.8437398959612771
+05,fog,medium,local,0.8617882816636877
+05,glare,heavy,fb heuristic,0.8326879696571953
+05,glare,heavy,local,0.8755527397159307
+05,glare,medium,fb heuristic,0.8498132986381395
+05,glare,medium,local,0.888332152937877
+05,jpeg,heavy,fb heuristic,0.7924065157972838
+05,jpeg,heavy,local,0.855754148028988
+05,jpeg,medium,fb heuristic,0.856352682796377
+05,jpeg,medium,local,0.9010753566613108
+05,night,heavy,fb heuristic,0.8310548715740695
+05,night,heavy,local,0.8750510363901124
+05,night,medium,fb heuristic,0.864925570837373
+05,night,medium,local,0.8947436418331133
+05,rain,heavy,fb heuristic,0.6618315174618058
+05,rain,heavy,local,0.7589408435365671
+05,rain,medium,fb heuristic,0.7066690699281353
+05,rain,medium,local,0.8198950921633816
+05,snow,heavy,fb heuristic,0.6617583084349727
+05,snow,heavy,local,0.8138981153280369
+05,snow,medium,fb heuristic,0.6933130677219638
+05,snow,medium,local,0.8738043851592989

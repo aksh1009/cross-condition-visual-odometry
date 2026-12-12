@@ -1,0 +1,6 @@
+comparison,diff_pts,CI,confirmed
+verified-rel-grid vs verified-fb-grid,-0.2677376171352075,"[-0.78, +0.24]",False
+verified-rel-grid vs verified-fb,0.29451137884872824,"[-0.32, +0.91]",False
+verified-rel-grid vs verified-random-grid,0.8835341365461846,"[+0.29, +1.50]",True
+verified-rel-grid vs verified-rel,0.6961178045515395,"[+0.08, +1.34]",True
+verified-rel-grid vs MAGSAC++,8.995983935742972,"[+7.50, +10.75]",True

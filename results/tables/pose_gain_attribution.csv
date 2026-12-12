@@ -1,0 +1,23 @@
+dataset,stage,comparison,diff_pts,lo,hi,p_boot,role,p_holm,significant
+KITTI 00 test,robust estimator,MAGSAC++ − RANSAC,3.433667781493868,1.40529327813658,5.375012712509962,0.002,secondary,0.032,True
+KITTI 00 test,"USAC PROSAC + local optimisation, random order",PROSAC-random − MAGSAC++,9.988851727982164,8.350031546024303,11.641781567452972,0.0005,secondary,0.0105,True
+KITTI 00 test,verification (PROSAC vs MAGSAC++ hypothesis),verified-random − PROSAC-random,1.0256410256410255,0.4904118908530623,1.584131914563014,0.0005,secondary,0.0105,True
+KITTI 00 test,ordering: FB vs random,verified-fb − verified-random,0.6243032329988852,-0.13375018824824017,1.3582872286490257,0.107,secondary,1.0,False
+KITTI 00 test,ordering: learned vs FB,verified-rel − verified-fb,-0.6465997770345596,-1.3820852785651483,0.08914642299977714,0.097,secondary,1.0,False
+KITTI 00 test,"spatial coverage, learned ranking",verified-rel-grid − verified-rel,1.4492753623188406,0.6244389813602086,2.2732464549839873,0.0005,secondary,0.0105,True
+KITTI 00 test,"spatial coverage, FB ranking",verified-fb-grid − verified-fb,0.3121516164994426,-0.334750445170522,1.00335007563123,0.392,secondary,1.0,False
+KITTI 00 test,"learned vs FB, both with grid",verified-rel-grid − verified-fb-grid,0.4905239687848384,-0.15593847188951046,1.1371237458193981,0.14,secondary,1.0,False
+KITTI 00 test,"refinement, unweighted",verified-rel + refine − verified-rel,0.8472686733556299,0.4228232456009321,1.315210184441028,0.0005,secondary,0.0105,True
+KITTI 00 test,reliability weights in refinement,verified-rel + weighted refine − verified-rel + refine,0.2229654403567447,0.0,0.44653073581133573,0.074,secondary,0.8879999999999999,False
+KITTI 05,robust estimator,MAGSAC++ − RANSAC,3.266398929049531,1.4197506160009266,5.1711646123748105,0.001,secondary,0.017,True
+KITTI 05,ordering: FB vs random,verified-fb − verified-random,1.0174029451137885,0.24108650321740424,1.84940734772921,0.014,secondary,0.21,False
+KITTI 05,ordering: learned vs FB,verified-rel − verified-fb,0.214190093708166,-0.45699852851451733,0.882836855238691,0.557,secondary,1.0,False
+KITTI 05,"spatial coverage, learned ranking",verified-rel-grid − verified-rel,0.08032128514056225,-0.5360565041117599,0.7223210633771108,0.804,secondary,1.0,False
+KITTI 05,"spatial coverage, FB ranking",verified-fb-grid − verified-fb,-0.13386880856760375,-0.9363358519271302,0.5882352941176471,0.806,secondary,1.0,False
+KITTI 05,"learned vs FB, both with grid",verified-rel-grid − verified-fb-grid,0.428380187416332,-0.1340860037028395,0.9903772871317335,0.167,secondary,1.0,False
+KITTI 07,robust estimator,MAGSAC++ − RANSAC,1.285140562248996,-0.5080417983037788,2.9687280656753656,0.15,secondary,1.0,False
+KITTI 07,ordering: FB vs random,verified-fb − verified-random,0.856760374832664,0.13386880856760375,1.6327623126338329,0.017,secondary,0.23800000000000002,False
+KITTI 07,ordering: learned vs FB,verified-rel − verified-fb,-0.4016064257028112,-1.0995259757635996,0.2946711408259063,0.274,secondary,1.0,False
+KITTI 07,"spatial coverage, learned ranking",verified-rel-grid − verified-rel,0.6961178045515395,0.0802128319380811,1.3386970485046774,0.026,secondary,0.33799999999999997,False
+KITTI 07,"spatial coverage, FB ranking",verified-fb-grid − verified-fb,0.5622489959839357,-0.10801213326788771,1.2834396271276642,0.114,secondary,1.0,False
+KITTI 07,"learned vs FB, both with grid",verified-rel-grid − verified-fb-grid,-0.2677376171352075,-0.8288770053475937,0.24096546873084196,0.331,PRIMARY,,False

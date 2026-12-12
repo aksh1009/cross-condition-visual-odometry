@@ -1,0 +1,9 @@
+data/
+results/run/
+results/quick/
+*.pkl
+*.pkl.json
+*.npz
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

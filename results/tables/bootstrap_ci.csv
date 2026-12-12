@@ -1,0 +1,10 @@
+comparison,d_accurate_pts,acc_CI,acc_significant,d_catastrophic,cat_CI,cat_significant
+verified-rel  vs  RANSAC,14.425863991081384,"[+12.86, +16.12]",True,-187,"[-228, -147]",True
+verified-rel  vs  MAGSAC++,10.992196209587513,"[+9.50, +12.51]",True,-297,"[-352, -239]",True
+verified-random  vs  MAGSAC++,11.014492753623188,"[+9.43, +12.54]",True,-288,"[-341, -236]",True
+verified-fb  vs  verified-random,0.6243032329988852,"[-0.13, +1.38]",False,-31,"[-58, -7]",True
+verified-rel  vs  verified-fb,-0.6465997770345596,"[-1.38, +0.07]",False,22,"[-2, +46]",False
+verified-rel  vs  verified-random,-0.022296544035674472,"[-0.87, +0.83]",False,-9,"[-38, +19]",False
+PROSAC-rel  vs  PROSAC-fb,-3.3890746934225198,"[-4.55, -2.23]",True,151,"[+105, +198]",True
+verified-rel + weighted refine  vs  verified-rel + refine,0.2229654403567447,"[-0.02, +0.47]",False,-7,"[-14, -1]",True
+verified-rel + refine  vs  verified-rel,0.8472686733556299,"[+0.42, +1.32]",True,-19,"[-30, -9]",True

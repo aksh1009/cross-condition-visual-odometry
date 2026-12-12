@@ -1,0 +1,8 @@
+# Full run: reproduces the published numbers (~2-3 h on one CPU core from an empty cache, ~2.4 GB Boreas download).
+quick: false
+run_recon: true
+run_boreas: true
+clean_run: false          # true: delete all cached results first
+reuse_legacy_cache: false # never reuse caches written by older notebook versions
+kitti_root: ./data/kitti
+output_dir: ./results/run

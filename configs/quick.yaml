@@ -1,0 +1,8 @@
+# Smoke test: shorter KITTI blocks and 80 Boreas frames per drive (~40 min). NOT the source of any published number.
+quick: true
+run_recon: true
+run_boreas: true
+clean_run: false
+reuse_legacy_cache: false
+kitti_root: ./data/kitti
+output_dir: ./results/quick

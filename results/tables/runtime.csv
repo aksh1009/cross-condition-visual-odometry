@@ -1,0 +1,18 @@
+step,ms_per_frame,note
+KLT tracking + cue extraction,23.13299576441447,
+reliability model inference,5.542435646057129,
+"model training (one HGB, offline)",,2.3 s per model
+estimator: RANSAC,11.430392004840218,
+estimator: MAGSAC++,5.806752218716386,
+estimator: PROSAC-random,4.563234269685437,
+estimator: PROSAC-fb,3.835618775026455,
+estimator: PROSAC-rel,9.698501265833078,
+estimator: verified-random,8.413456382028501,
+estimator: verified-fb,7.263864296070043,
+estimator: verified-rel,13.909994027553463,
+estimator: verified-oracle,6.8329121622619295,
+estimator: verified-rel + refine,20.21759053403584,
+estimator: verified-rel + weighted refine,19.84450798502468,
+estimator: verified-random-grid,8.3155617134494,
+estimator: verified-fb-grid,7.788332010990003,
+estimator: verified-rel-grid,13.478513279620357,

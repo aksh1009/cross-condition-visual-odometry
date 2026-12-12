@@ -1,0 +1,45 @@
+{
+ "config": {
+  "quick": false,
+  "run_recon": true,
+  "run_boreas": true,
+  "use_drive_cache": false,
+  "reuse_legacy_cache": false,
+  "clean_run": false,
+  "kitti_root": null,
+  "output_dir": "/content/results_v4"
+ },
+ "blocks_00": {
+  "train": [
+   0,
+   500
+  ],
+  "val": [
+   550,
+   650
+  ],
+  "test": [
+   700,
+   1000
+  ]
+ },
+ "block_05": [
+  0,
+  250
+ ],
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "opencv": "4.14.0",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.10.0",
+  "matplotlib": "3.11.2"
+ },
+ "hardware": {
+  "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "cpu_count": 4,
+  "colab": false
+ }
+}
